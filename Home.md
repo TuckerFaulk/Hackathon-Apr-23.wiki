@@ -1,5 +1,5 @@
 Welcome to the Charlie Charlie 1 wiki!
 Here you'll find:
-* Instructions on how to fork and set up your own repo
+* [Guide on forking and setting up the project.](https://github.com/TuckerFaulk/Hackathon-Apr-23/wiki/Forking-and-Set-Up)
 * Things to remember before pushing to GitHub
 * How to submit a pull request and sync your fork
